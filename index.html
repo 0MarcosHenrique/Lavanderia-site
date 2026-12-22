@@ -45,22 +45,154 @@
         </div>
       </div>
 
-      <!-- Etiqueta de roupa -->
-      <div class="tag" aria-hidden="true">
-        <div class="tag__hole"></div>
-        <p class="tag__brand" data-brand>Lava Verde</p>
-        <div class="tag__symbols">
-          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h30l-3.500 20H8.500z"/><path d="M10 12c3-3 6 3 10 0s7 3 10 0" /><text x="20" y="28" font-size="10" font-family="Work Sans" font-weight="600" fill="currentColor" stroke="none" text-anchor="middle">30</text></svg>
-          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M20 6 35 33H5z"/><path d="M12 31 28 31" opacity="0"/><path d="M5 5 35 35"/></svg>
-          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><rect x="5" y="5" width="30" height="30" rx="2"/><circle cx="20" cy="20" r="9"/></svg>
-          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M5 28h30c0-9-6-15-14-15H11c-2 0-3 1-3 3v4"/><path d="M5 28v4h30v-4"/><circle cx="26" cy="21" r="1" fill="currentColor"/></svg>
-        </div>
-        <ul class="tag__list">
-          <li>Não encolhe</li>
-          <li>Não desbota</li>
-          <li>Cheiro de limpo</li>
-        </ul>
-        <p class="tag__foot">Lavar com carinho.</p>
+      <!-- Maquina de lavar (SVG) -->
+      <div class="machine" aria-hidden="true">
+        <svg viewBox="0 0 400 510" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="bodyH" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="#c3cfc8"/><stop offset=".07" stop-color="#f4f8f6"/>
+              <stop offset=".5" stop-color="#ffffff"/><stop offset=".93" stop-color="#e6eeea"/><stop offset="1" stop-color="#b9c6bf"/>
+            </linearGradient>
+            <linearGradient id="bodyV" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#8fa398" stop-opacity=".22"/>
+            </linearGradient>
+            <linearGradient id="ring" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#d3dcd7"/><stop offset=".75" stop-color="#f6f9f7"/><stop offset="1" stop-color="#b4c1ba"/>
+            </linearGradient>
+            <radialGradient id="gasket" cx=".5" cy=".5" r=".5">
+              <stop offset=".82" stop-color="#1b2220"/><stop offset=".94" stop-color="#3c4844"/><stop offset="1" stop-color="#232b28"/>
+            </radialGradient>
+            <radialGradient id="drumBack" cx=".5" cy=".5" r=".5">
+              <stop offset="0" stop-color="#54747c"/><stop offset=".7" stop-color="#2d4c54"/><stop offset="1" stop-color="#18303a"/>
+            </radialGradient>
+            <linearGradient id="baffle" x1="0" x2="1">
+              <stop offset="0" stop-color="#6f8a92"/><stop offset=".5" stop-color="#b6cbd1"/><stop offset="1" stop-color="#5d777f"/>
+            </linearGradient>
+            <radialGradient id="vignette" cx=".5" cy=".5" r=".5">
+              <stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/>
+            </radialGradient>
+            <radialGradient id="knob" cx=".35" cy=".3" r=".8">
+              <stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#cdd8d2"/><stop offset="1" stop-color="#8a9a91"/>
+            </radialGradient>
+            <linearGradient id="waterFill" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0" stop-color="#9fe6ee" stop-opacity=".75"/><stop offset="1" stop-color="#2fa9bd" stop-opacity=".7"/>
+            </linearGradient>
+            <pattern id="holes" width="15" height="15" patternUnits="userSpaceOnUse">
+              <circle cx="7.500" cy="7.500" r="2.600" fill="#0a161a" opacity=".7"/>
+            </pattern>
+            <clipPath id="drumClip"><circle cx="200" cy="300" r="100"/></clipPath>
+            <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.800" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+          </defs>
+
+          <g class="m-shake">
+            <!-- sombra no chao -->
+            <ellipse cx="200" cy="494" rx="170" ry="11" fill="#000" opacity=".3" filter="url(#soft)"/>
+            <!-- pes -->
+            <rect x="50" y="476" width="36" height="12" rx="4" fill="#26302c"/>
+            <rect x="314" y="476" width="36" height="12" rx="4" fill="#26302c"/>
+
+            <!-- corpo -->
+            <rect x="20" y="20" width="360" height="462" rx="34" fill="url(#bodyH)" stroke="#aebbb4" stroke-width="1.500"/>
+            <rect x="20" y="20" width="360" height="462" rx="34" fill="url(#bodyV)"/>
+            <rect x="34" y="24" width="332" height="3" rx="1.500" fill="#fff" opacity=".9"/>
+
+            <!-- painel -->
+            <path d="M20 122h360" stroke="#c4d0c9" stroke-width="2"/>
+            <path d="M20 124h360" stroke="#fff" stroke-width="1.500" opacity=".9"/>
+
+            <!-- gaveta de sabao -->
+            <rect x="42" y="42" width="124" height="54" rx="10" fill="#d5dfd9" stroke="#b3c0b9"/>
+            <rect x="48" y="48" width="112" height="42" rx="7" fill="#eef3f0" stroke="#c8d3cd"/>
+            <rect x="62" y="62" width="64" height="14" rx="7" fill="#c3cfc8"/>
+            <rect x="62" y="62" width="64" height="6" rx="3" fill="#dfe7e2"/>
+            <circle cx="142" cy="69" r="5" fill="#0e6b45"/>
+
+            <!-- display -->
+            <rect x="182" y="42" width="92" height="54" rx="9" fill="#0a1a14" stroke="#9fb0a6" stroke-width="2"/>
+            <rect x="186" y="46" width="84" height="46" rx="6" fill="#0d261c"/>
+            <text x="228" y="59" text-anchor="middle" font-family="Work Sans, sans-serif" font-size="8" font-weight="600" fill="#52e3a0" opacity=".85" letter-spacing="1">30°C · ECO</text>
+            <text class="m-time" x="228" y="83" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-size="25" font-weight="800" fill="#6ff0b4" filter="url(#glow)">0:42</text>
+
+            <!-- botao seletor -->
+            <circle cx="324" cy="70" r="33" fill="#000" opacity=".12"/>
+            <g stroke="#8a9a91" stroke-width="2" stroke-linecap="round"><line x1="324" y1="24" x2="324" y2="30" transform="rotate(-120 324 66)"/><line x1="324" y1="24" x2="324" y2="30" transform="rotate(-80 324 66)"/><line x1="324" y1="24" x2="324" y2="30" transform="rotate(-40 324 66)"/><line x1="324" y1="24" x2="324" y2="30" transform="rotate(0 324 66)"/><line x1="324" y1="24" x2="324" y2="30" transform="rotate(40 324 66)"/><line x1="324" y1="24" x2="324" y2="30" transform="rotate(80 324 66)"/><line x1="324" y1="24" x2="324" y2="30" transform="rotate(120 324 66)"/></g>
+            <circle cx="324" cy="66" r="29" fill="url(#knob)" stroke="#8a9a91"/>
+            <circle cx="324" cy="66" r="21" fill="none" stroke="#fff" stroke-opacity=".7"/>
+            <rect x="322" y="42" width="4" height="15" rx="2" fill="#0e6b45" transform="rotate(40 324 66)"/>
+
+            <!-- dobradicas e trava -->
+            <rect x="36" y="238" width="20" height="30" rx="5" fill="#aab8b0" stroke="#8d9c94"/>
+            <rect x="36" y="338" width="20" height="30" rx="5" fill="#aab8b0" stroke="#8d9c94"/>
+            <rect x="344" y="288" width="16" height="26" rx="5" fill="#aab8b0" stroke="#8d9c94"/>
+
+            <!-- porta: anel externo -->
+            <circle cx="200" cy="304" r="146" fill="#000" opacity=".10" filter="url(#soft)"/>
+            <circle cx="200" cy="300" r="141" fill="url(#ring)" stroke="#a9b7af" stroke-width="1.500"/>
+            <circle cx="200" cy="300" r="132" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="2"/>
+            <circle cx="200" cy="300" r="128" fill="none" stroke="#b8c5be" stroke-width="1.500"/>
+            <!-- borracha -->
+            <circle cx="200" cy="300" r="122" fill="url(#gasket)"/>
+            <circle cx="200" cy="300" r="113" fill="none" stroke="#46524e" stroke-width="2.500" opacity=".8"/>
+            <circle cx="200" cy="300" r="107" fill="#0b1315"/>
+
+            <!-- interior do tambor -->
+            <g clip-path="url(#drumClip)">
+              <circle cx="200" cy="300" r="100" fill="url(#drumBack)"/>
+              <g class="m-drum">
+                <circle cx="200" cy="300" r="100" fill="url(#holes)"/>
+                <rect x="188" y="198" width="24" height="42" rx="8" fill="url(#baffle)" transform="rotate(0 200 300)"/><rect x="188" y="198" width="24" height="42" rx="8" fill="url(#baffle)" transform="rotate(120 200 300)"/><rect x="188" y="198" width="24" height="42" rx="8" fill="url(#baffle)" transform="rotate(240 200 300)"/>
+              </g>
+
+              <!-- roupas -->
+              <g class="m-cloth c1"><g transform="translate(168 346) rotate(-8) scale(1.35)">
+                <path d="M-27 -15 L-12 -23 Q0 -14 12 -23 L27 -15 L38 -2 L25 7 L19 0 L19 29 L-19 29 L-19 0 L-25 7 L-38 -2 Z" fill="#1fa971" stroke="#0d7a50" stroke-width="1.500"/>
+                <path d="M-12 -23 Q0 -12 12 -23" fill="none" stroke="#0b5c3b" stroke-width="3"/>
+                <path d="M-8 6 q8 6 16 0 M-14 16 h28" fill="none" stroke="#0d7a50" stroke-width="1.500" opacity=".6"/>
+              </g></g>
+              <g class="m-cloth c2"><g transform="translate(236 352) rotate(14) scale(1.3)">
+                <rect x="-31" y="-15" width="62" height="30" rx="7" fill="#8fe0ea" stroke="#4fb4c4" stroke-width="1.500"/>
+                <path d="M-31 -5h62M-31 5h62" stroke="#fff" stroke-width="3" opacity=".8"/>
+                <path d="M-31 -15 q-5 15 0 30" fill="none" stroke="#4fb4c4" stroke-width="2"/>
+              </g></g>
+              <g class="m-cloth c3"><g transform="translate(200 372) rotate(-3) scale(1.25)">
+                <ellipse rx="34" ry="17" fill="#ffffff" stroke="#c9d5ce" stroke-width="1.500"/>
+                <path d="M-22 -4 q12 10 26 2 M-10 8 q14 -3 26 -6" fill="none" stroke="#d3ddd7" stroke-width="2" stroke-linecap="round"/>
+              </g></g>
+              <g class="m-cloth c4"><g transform="translate(138 366) rotate(30) scale(1.3)">
+                <path d="M-8 -22 h15 v20 l15 7 q9 5 4 14 q-5 9 -14 4 l-22 -11 z" fill="#ffd23f" stroke="#d9a90f" stroke-width="1.500"/>
+                <path d="M-8 -14 h15" stroke="#d9a90f" stroke-width="2"/>
+              </g></g>
+
+              <!-- agua -->
+              <g class="m-water">
+                <path class="m-wave w2" d="M-100 352 q25 -9 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 L500 440 L-100 440 Z" fill="#2fa9bd" opacity=".45"/>
+                <path class="m-wave w1" d="M-100 344 q25 -9 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 L500 440 L-100 440 Z" fill="url(#waterFill)"/>
+              </g>
+              <!-- espuma/bolhas -->
+              <g fill="#fff" fill-opacity=".55" stroke="#fff" stroke-opacity=".9">
+                <circle class="m-bub" cx="168" cy="392" r="4.500" style="animation-delay:-.4s"/>
+                <circle class="m-bub" cx="214" cy="386" r="3.200" style="animation-delay:-1.800s"/>
+                <circle class="m-bub" cx="246" cy="394" r="5.500" style="animation-delay:-2.600s"/>
+                <circle class="m-bub" cx="190" cy="398" r="2.600" style="animation-delay:-1.100s"/>
+                <circle class="m-bub" cx="128" cy="384" r="3.600" style="animation-delay:-3.200s"/>
+                <circle class="m-bub" cx="270" cy="380" r="3" style="animation-delay:-.9s"/>
+              </g>
+              <circle cx="200" cy="300" r="100" fill="url(#vignette)"/>
+            </g>
+
+            <!-- vidro: contorno e reflexos -->
+            <circle cx="200" cy="300" r="104" fill="none" stroke="#06100f" stroke-width="5"/>
+            <circle cx="200" cy="300" r="101" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1.500"/>
+            <path d="M118 262 A95 95 0 0 1 190 207" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="7" stroke-linecap="round"/>
+            <path d="M108 292 A95 95 0 0 1 112 276" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="4" stroke-linecap="round"/>
+            <ellipse cx="156" cy="252" rx="38" ry="13" transform="rotate(-38 156 252)" fill="#fff" opacity=".13"/>
+            <path d="M272 352 A95 95 0 0 1 232 392" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="5" stroke-linecap="round"/>
+
+            <!-- marca -->
+            <text x="200" y="468" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-size="14" font-weight="800" letter-spacing="2.500" fill="#0e6b45" data-brand>Lava Verde</text>
+          </g>
+        </svg>
       </div>
     </div>
     <div class="tiles" aria-hidden="true"></div>

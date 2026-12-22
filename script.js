@@ -39,3 +39,13 @@ nav.querySelectorAll("a").forEach(a =>
     menuBtn.setAttribute("aria-expanded", "false");
   })
 );
+
+// Relógio do display da máquina (conta regressiva em loop)
+const timeEl = document.querySelector(".m-time");
+if (timeEl) {
+  let s = 42;
+  setInterval(() => {
+    s = s <= 0 ? 45 : s - 1;
+    timeEl.textContent = "0:" + String(s).padStart(2, "0");
+  }, 1000);
+}

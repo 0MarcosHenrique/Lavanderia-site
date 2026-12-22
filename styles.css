@@ -49,26 +49,30 @@ p { margin: 0; }
 .hero__in { display: grid; grid-template-columns: 1.15fr .85fr; gap: 3rem; align-items: center; padding-bottom: clamp(3.5rem, 7vw, 5.5rem); }
 .kicker { font-weight: 600; text-transform: uppercase; letter-spacing: .14em; font-size: .8rem; color: var(--aqua); margin-bottom: 1.2rem; }
 .hero h1 { font-size: clamp(2.6rem, 6.4vw, 5.2rem); font-weight: 800; }
-.hero h1 u { text-decoration: none; background: linear-gradient(transparent 62%, var(--yellow) 62% 92%, transparent 92%); color: #fff; padding: 0 .05em; }
-.hero h1 u { color: var(--green-dark); }
+.hero h1 u { text-decoration: none; background: var(--yellow); color: var(--green-dark); padding: 0 .14em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .hero__sub { font-size: 1.2rem; max-width: 30em; margin: 1.6rem 0 2rem; color: #d3ebdd; }
 .hero__btns { display: flex; align-items: center; gap: 1.8rem; flex-wrap: wrap; }
 
-/* Etiqueta de roupa */
-.tag {
-  position: relative; justify-self: center; width: min(320px, 100%); background: #fff; color: var(--ink);
-  padding: 3.2rem 1.6rem 1.6rem; transform: rotate(5deg); border-radius: 4px;
-  box-shadow: 8px 10px 0 rgba(0, 0, 0, .18);
-  outline: 2px dashed #b9c9bf; outline-offset: -10px;
-}
-.tag__hole { position: absolute; top: 14px; left: 50%; width: 18px; height: 18px; margin-left: -9px; border-radius: 50%; background: var(--green); box-shadow: inset 0 0 0 3px #e3e3e3; }
-.tag__brand { font: 800 1.9rem var(--head); text-align: center; letter-spacing: -.02em; color: var(--green); margin-bottom: 1rem; }
-.tag__symbols { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; padding: 1rem 0; border-block: 2px solid var(--ink); margin-bottom: 1rem; }
-.tag__symbols svg { width: 100%; max-width: 46px; margin-inline: auto; }
-.tag__list { list-style: none; margin: 0; padding: 0; font-weight: 600; font-size: .95rem; }
-.tag__list li { padding: .3rem 0; border-bottom: 1px dotted #9db0a4; }
-.tag__list li::before { content: "✓ "; color: var(--green); }
-.tag__foot { margin-top: 1rem; text-align: center; font: 600 .85rem var(--body); text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
+/* Máquina de lavar */
+.machine { justify-self: center; width: min(400px, 100%); }
+.machine svg { display: block; width: 100%; height: auto; overflow: visible; }
+.m-shake { animation: shake .3s linear infinite; }
+.m-drum, .m-cloth { transform-origin: 200px 300px; }
+.m-drum { animation: spin 16s linear infinite; }
+.m-cloth { animation: tumble 5.4s ease-in-out infinite; }
+.m-cloth.c2 { animation-duration: 6.6s; animation-delay: -2s; }
+.m-cloth.c3 { animation-duration: 4.8s; animation-delay: -1s; }
+.m-cloth.c4 { animation-duration: 6s; animation-delay: -3.5s; }
+.m-wave.w1 { animation: wave 3.6s linear infinite; }
+.m-wave.w2 { animation: wave 5.4s linear infinite reverse; }
+.m-water { animation: slosh 5.4s ease-in-out infinite; transform-origin: 200px 300px; }
+.m-bub { animation: bubble 3.6s ease-in infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes tumble { 0%, 100% { transform: rotate(-38deg); } 50% { transform: rotate(32deg); } }
+@keyframes wave { to { transform: translateX(-100px); } }
+@keyframes slosh { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+@keyframes bubble { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translateY(-34px); opacity: 0; } }
+@keyframes shake { 0%, 100% { transform: translate(0, 0); } 25% { transform: translate(.7px, .3px); } 50% { transform: translate(-.5px, .5px); } 75% { transform: translate(.4px, -.4px); } }
 
 /* Piso quadriculado */
 .tiles { height: 48px; background: repeating-conic-gradient(var(--green-dark) 0 25%, #fff 0 50%) 0 0 / 48px 48px; }
@@ -139,7 +143,7 @@ p { margin: 0; }
 /* Responsivo */
 @media (max-width: 860px) {
   .hero__in, .manifesto, .faq-wrap { grid-template-columns: 1fr; }
-  .tag { transform: rotate(3deg); margin-top: 1rem; }
+  .machine { width: min(320px, 80%); }
   .steps { grid-template-columns: 1fr 1fr; }
   .menu__row { grid-template-columns: 40px 1fr; row-gap: .4rem; }
   .menu__desc { grid-column: 2; }
