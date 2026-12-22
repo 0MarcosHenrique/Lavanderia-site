@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lava Verde | Lavanderia com roupa limpa, cheirosa e no prazo</title>
+  <meta name="description" content="Lavagem, secagem e passadoria com cuidado e praticidade. Peça pelo WhatsApp e receba suas roupas limpinhas.">
+  <meta name="theme-color" content="#12724f">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header" id="topo">
+  <div class="container header__inner">
+    <a href="#topo" class="brand" aria-label="Início">
+      <img src="assets/logo.svg" alt="" width="40" height="40">
+      <span data-brand>Lava Verde</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn--primary header__cta" data-whatsapp href="#contato">Pedir orçamento</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="bubbles" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <span class="pill">🌿 Lavanderia de bairro, cuidado de gente grande</span>
+        <h1>Suas roupas <em>limpinhas</em>, cheirosas e sem você perder tempo.</h1>
+        <p>Lavamos, secamos e passamos com carinho. Você escolhe: leva até nós ou a gente busca e entrega.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" data-whatsapp href="#contato">Chamar no WhatsApp</a>
+          <a class="btn btn--ghost btn--lg" href="#servicos">Ver serviços</a>
+        </div>
+        <ul class="hero__facts">
+          <li><strong>24h</strong> entrega express*</li>
+          <li><strong>100%</strong> produtos suaves</li>
+          <li><strong>Delivery</strong> na sua porta</li>
+        </ul>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="machine">
+          <div class="machine__top"><span></span><span></span><b></b></div>
+          <div class="machine__door">
+            <div class="machine__water"></div>
+            <div class="machine__shirt">👕</div>
+          </div>
+        </div>
+        <div class="float float--a">✨ Cheirinho de limpo</div>
+        <div class="float float--b">🧺 Dobradinha</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="section" id="servicos">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Serviços</span>
+        <h2>Tudo para suas roupas em um só lugar</h2>
+        <p>Do dia a dia às peças mais delicadas, cada item recebe o tratamento certo.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card__icon">🫧</div>
+          <h3>Lavagem por peso</h3>
+          <p>Roupas do dia a dia lavadas, secas e dobradas. Prático e econômico.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">🛏️</div>
+          <h3>Cama, mesa e banho</h3>
+          <p>Edredons, cobertores, lençóis, toalhas e cortinas bem limpinhos.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">👔</div>
+          <h3>Passadoria</h3>
+          <p>Camisas e peças sociais impecáveis, no cabide ou dobradas.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">🧥</div>
+          <h3>Peças delicadas</h3>
+          <p>Tecidos sensíveis, roupas de festa e casacos com cuidado extra.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">⚡</div>
+          <h3>Serviço express</h3>
+          <p>Precisa para hoje ou amanhã? A gente prioriza o seu pedido.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">🚚</div>
+          <h3>Busca e entrega</h3>
+          <p>Retiramos e entregamos na sua casa ou trabalho, no horário combinado.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="section section--green" id="como-funciona">
+    <div class="container">
+      <div class="section__head section__head--light">
+        <span class="eyebrow">Como funciona</span>
+        <h2>Simples como deve ser</h2>
+      </div>
+      <ol class="steps">
+        <li><span class="steps__n">1</span><h3>Você chama</h3><p>Manda mensagem no WhatsApp e combina entrega ou retirada.</p></li>
+        <li><span class="steps__n">2</span><h3>A gente cuida</h3><p>Separamos, lavamos e secamos cada peça do jeito certo.</p></li>
+        <li><span class="steps__n">3</span><h3>Passamos e dobramos</h3><p>Tudo conferido, dobrado e embalado com capricho.</p></li>
+        <li><span class="steps__n">4</span><h3>Você recebe</h3><p>Pega no balcão ou recebe em casa, pronto para usar.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="section" id="diferenciais">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">Por que escolher a gente</span>
+        <h2>Cuidado de verdade, do primeiro ao último fio</h2>
+        <p class="lead">Tratamos suas roupas como se fossem nossas. Sem pressa, sem mistura e sem surpresas.</p>
+        <a class="btn btn--primary" data-whatsapp href="#contato">Quero experimentar</a>
+      </div>
+      <ul class="checks">
+        <li><b>Produtos suaves</b><span>Sabões e amaciantes que respeitam o tecido e a pele.</span></li>
+        <li><b>Lavagem separada</b><span>Cores e tecidos separados para não manchar nem desbotar.</span></li>
+        <li><b>Prazo combinado</b><span>Você sabe quando fica pronto, e a gente cumpre.</span></li>
+        <li><b>Atendimento próximo</b><span>Conversa direta pelo WhatsApp, sem complicação.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--mint" id="faq">
+    <div class="container container--narrow">
+      <div class="section__head">
+        <span class="eyebrow">Dúvidas</span>
+        <h2>Perguntas frequentes</h2>
+      </div>
+      <details class="faq">
+        <summary>Qual o prazo para ficar pronto?</summary>
+        <p>O prazo padrão é informado no momento do pedido. Também temos serviço express para quem tem pressa.</p>
+      </details>
+      <details class="faq">
+        <summary>Vocês buscam e entregam em casa?</summary>
+        <p>Sim! Chame no WhatsApp para confirmar se atendemos o seu endereço e combinar o horário.</p>
+      </details>
+      <details class="faq">
+        <summary>Como é cobrado o serviço?</summary>
+        <p>Lavagem por peso e peças especiais por unidade. Peça um orçamento rápido pelo WhatsApp.</p>
+      </details>
+      <details class="faq">
+        <summary>Lavam peças delicadas?</summary>
+        <p>Sim. Peças delicadas recebem um tratamento separado, com produtos e programas adequados.</p>
+      </details>
+      <details class="faq">
+        <summary>Quais formas de pagamento?</summary>
+        <p>Pix, cartão e dinheiro. Confirme as opções no atendimento.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section" id="contato">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>Bora deixar essa roupa nova?</h2>
+          <p>Chame no WhatsApp e peça seu orçamento agora mesmo.</p>
+          <a class="btn btn--light btn--lg" data-whatsapp href="#contato">Chamar no WhatsApp</a>
+        </div>
+        <ul class="contact">
+          <li><span>📍</span><div><b>Endereço</b><br><span data-address>Rua Exemplo, 123, Bairro, Cidade</span></div></li>
+          <li><span>🕘</span><div><b>Horário</b><br><span data-hours>Seg a Sex: 8h às 18h · Sáb: 8h às 13h</span></div></li>
+          <li><span>📞</span><div><b>Telefone</b><br><span data-phone>(00) 00000-0000</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="brand brand--footer">
+      <img src="assets/logo.svg" alt="" width="36" height="36">
+      <span data-brand>Lava Verde</span>
+    </div>
+    <p>© <span id="year"></span> <span data-brand>Lava Verde</span>. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<a class="wa-float" data-whatsapp href="#contato" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11 19.9L3 29l6.3-1.9A13 13 0 1 0 16 3zm0 2.4a10.6 10.6 0 1 1-5.6 19.6l-.4-.2-3.7 1.1 1.2-3.6-.3-.4A10.6 10.6 0 0 1 16 5.4zm-4 5.3c-.3 0-.7.1-1 .5-.4.4-1.300 1.300-1.300 3.100s1.300 3.600 1.500 3.800c.2.300 2.600 4.100 6.400 5.600 3.100 1.200 3.700.9 4.400.9.700-.1 2.200-.9 2.500-1.800.3-.9.3-1.600.2-1.800-.1-.2-.3-.3-.7-.5l-2.300-1.100c-.3-.1-.6-.2-.8.200l-1 1.200c-.2.200-.4.300-.7.100-.4-.2-1.500-.5-2.800-1.700-1-.9-1.700-2-1.900-2.400-.2-.4 0-.5.200-.7l.5-.6c.2-.2.200-.4.400-.6.100-.3.100-.5 0-.7l-1-2.400c-.3-.6-.5-.5-.7-.5z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
