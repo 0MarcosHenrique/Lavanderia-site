@@ -15,11 +15,11 @@ document.querySelectorAll("[data-brand]").forEach(el => (el.textContent = CONFIG
 document.querySelectorAll("[data-address]").forEach(el => (el.textContent = CONFIG.endereco));
 document.querySelectorAll("[data-hours]").forEach(el => (el.textContent = CONFIG.horario));
 document.querySelectorAll("[data-phone]").forEach(el => (el.textContent = CONFIG.telefone));
-document.title = `${CONFIG.nome} | Lavanderia com roupa limpa, cheirosa e no prazo`;
+document.title = `${CONFIG.nome} | Lavanderia`;
 
-const waUrl = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(CONFIG.mensagem)}`;
 document.querySelectorAll("[data-whatsapp]").forEach(a => {
-  a.href = waUrl;
+  const msg = a.dataset.msg || CONFIG.mensagem;
+  a.href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
   a.target = "_blank";
   a.rel = "noopener";
 });
