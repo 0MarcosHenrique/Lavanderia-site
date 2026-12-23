@@ -356,33 +356,71 @@
   </section>
 
   <!-- FAQ -->
-  <section class="block" id="duvidas">
-    <div class="wrap faq-wrap">
-      <h2 class="h-big">Dúvidas</h2>
-      <div>
-        <details class="faq"><summary>Em quanto tempo fica pronto?</summary><p>Depende do serviço. Na hora do pedido a gente já te passa o prazo certinho. Se for urgente, pergunta pelo express.</p></details>
-        <details class="faq"><summary>Vocês buscam e entregam?</summary><p>Sim. Manda seu endereço no WhatsApp que a gente confirma se atende a sua região.</p></details>
-        <details class="faq"><summary>Como é cobrado?</summary><p>Roupa do dia a dia é por quilo, peças especiais são por unidade. Pede um orçamento que a gente responde rápido.</p></details>
-        <details class="faq"><summary>Lavam peça delicada?</summary><p>Lavamos. Elas vão separadas, com produto e programa adequados ao tecido.</p></details>
-        <details class="faq"><summary>Como posso pagar?</summary><p>Confirma com a gente no atendimento quais formas estão disponíveis.</p></details>
+  <section class="block faq-sec" id="duvidas" aria-labelledby="faq-titulo">
+    <div class="faq-wrap">
+      <div class="faq__intro">
+        <p class="faq__eyebrow rv" data-reveal>Sem complicação</p>
+        <h2 class="faq__title rv" id="faq-titulo" data-reveal style="--d:.08s">Ficou alguma dúvida?</h2>
+        <p class="faq__lead rv" data-reveal style="--d:.16s">A gente responde. Afinal, cuidar da sua roupa não precisa ser complicado.</p>
+        <div class="faq__art" data-reveal aria-hidden="true">
+          <svg viewBox="0 0 140 118" width="140" height="118" focusable="false">
+            <g class="faq__b faq__b1"><rect x="0" y="6" width="86" height="58" rx="15" fill="#0a4a33"/><path d="M14 60 12 82 38 62z" fill="#0a4a33"/><circle cx="27" cy="35" r="4.5" fill="#f7f6ee"/><circle cx="43" cy="35" r="4.5" fill="#f7f6ee"/><circle cx="59" cy="35" r="4.5" fill="#f7f6ee"/></g>
+            <g class="faq__b faq__b2"><rect x="52" y="42" width="86" height="58" rx="15" fill="#7fd6e0" stroke="#fbfaf3" stroke-width="5" paint-order="stroke"/><path d="M114 96 124 114 128 94z" fill="#7fd6e0" stroke="#fbfaf3" stroke-width="5" stroke-linejoin="round" paint-order="stroke"/><rect x="68" y="60" width="54" height="6" rx="3" fill="#052a1c"/><rect x="68" y="74" width="34" height="6" rx="3" fill="#052a1c"/></g>
+          </svg>
+        </div>
+        <div class="faq__help rv" data-reveal style="--d:.24s">
+          <p>Não encontrou sua resposta?</p>
+          <a class="btn" data-whatsapp href="#contato">Fala com a gente</a>
+        </div>
+      </div>
+      <div class="faq__list">
+        <div class="faq__item rv" data-reveal style="--d:0.00s">
+          <h3 class="faq__q"><button class="faq__btn" type="button" id="faq-b1" aria-controls="faq-p1"><span>Em quanto tempo fica pronto?</span><span class="faq__ind" aria-hidden="true"></span></button></h3>
+          <div class="faq__panel" id="faq-p1" role="region" aria-labelledby="faq-b1"><div class="faq__inner"><p>Depende do serviço. Na hora do pedido a gente já te passa o prazo certinho. Se for urgente, pergunta pelo express.</p></div></div>
+        </div>
+        <div class="faq__item rv" data-reveal style="--d:0.08s">
+          <h3 class="faq__q"><button class="faq__btn" type="button" id="faq-b2" aria-controls="faq-p2"><span>Vocês buscam e entregam?</span><span class="faq__ind" aria-hidden="true"></span></button></h3>
+          <div class="faq__panel" id="faq-p2" role="region" aria-labelledby="faq-b2"><div class="faq__inner"><p>Sim. Manda seu endereço no WhatsApp que a gente confirma se atende a sua região.</p></div></div>
+        </div>
+        <div class="faq__item rv" data-reveal style="--d:0.16s">
+          <h3 class="faq__q"><button class="faq__btn" type="button" id="faq-b3" aria-controls="faq-p3"><span>Como é cobrado?</span><span class="faq__ind" aria-hidden="true"></span></button></h3>
+          <div class="faq__panel" id="faq-p3" role="region" aria-labelledby="faq-b3"><div class="faq__inner"><p>Roupa do dia a dia é por quilo, peças especiais são por unidade. Pede um orçamento que a gente responde rápido.</p></div></div>
+        </div>
+        <div class="faq__item rv" data-reveal style="--d:0.24s">
+          <h3 class="faq__q"><button class="faq__btn" type="button" id="faq-b4" aria-controls="faq-p4"><span>Tem serviço express?</span><span class="faq__ind" aria-hidden="true"></span></button></h3>
+          <div class="faq__panel" id="faq-p4" role="region" aria-labelledby="faq-b4"><div class="faq__inner"><p>Consulta a disponibilidade pelo WhatsApp. A gente vê o que dá pra fazer no seu caso e te responde.</p></div></div>
+        </div>
+        <div class="faq__item rv" data-reveal style="--d:0.32s">
+          <h3 class="faq__q"><button class="faq__btn" type="button" id="faq-b5" aria-controls="faq-p5"><span>Como posso pagar?</span><span class="faq__ind" aria-hidden="true"></span></button></h3>
+          <div class="faq__panel" id="faq-p5" role="region" aria-labelledby="faq-b5"><div class="faq__inner"><p>Confirma com a gente no atendimento quais formas estão disponíveis.</p></div></div>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- CONTATO -->
-  <section class="contact" id="contato">
+  <section class="contact" id="contato" aria-labelledby="contato-titulo">
     <div class="wrap contact__in">
-      <h2>Chama no zap.</h2>
-      <a class="btn btn--light btn--lg" data-whatsapp href="#contato">Abrir WhatsApp</a>
-      <dl class="info">
-        <div><dt>Onde fica</dt><dd data-address>Rua Exemplo, 123, Bairro, Cidade</dd></div>
-        <div><dt>Horário</dt><dd data-hours>Seg a Sex: 8h às 18h · Sáb: 8h às 13h</dd></div>
-        <div><dt>Telefone</dt><dd data-phone>(00) 00000-0000</dd></div>
-      </dl>
+      <p class="contact__eyebrow rv" data-reveal>Deixa a roupa com a gente.</p>
+      <h2 class="contact__title" id="contato-titulo" data-reveal>
+        <span class="mask"><span class="mask__in">Seu tempo</span></span>
+        <span class="mask"><span class="mask__in" style="--i:1">vale mais.</span></span>
+      </h2>
+      <p class="contact__lead rv" data-reveal style="--d:.2s">Deixa a lavanderia por nossa conta e aproveita o que realmente importa.</p>
+      <div class="contact__cta rv" data-reveal style="--d:.32s">
+        <a class="btn btn--light btn--lg contact__btn" data-whatsapp href="#contato">
+          <svg class="contact__msg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4.5h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-5 3.5v-3.5H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2z"/></svg>
+          Chamar no WhatsApp
+          <svg class="btn__arrow" viewBox="0 0 12 12" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8"/></svg>
+        </a>
+      </div>
+      <div class="contact__hours">
+        <span class="contact__rule" data-reveal style="--d:.45s" aria-hidden="true"></span>
+        <p class="rv" data-reveal style="--d:.6s"><span>Horário de atendimento</span><b data-hours>Seg a Sex: 8h às 18h · Sáb: 8h às 13h</b></p>
+      </div>
     </div>
   </section>
 </main>
-
 <footer class="footer">
   <div class="wrap footer__in">
     <span><b data-brand>Lava Verde</b> · Lavanderia</span>

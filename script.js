@@ -5,19 +5,22 @@ const CONFIG = {
   nome: "Lava Verde",                 // nome provisório
   whatsapp: "5500000000000",          // DDI + DDD + número, só dígitos (ex.: 5511999998888)
   mensagem: "Olá! Gostaria de um orçamento de lavanderia.",
-  endereco: "Rua Exemplo, 123, Bairro, Cidade",
-  horario: "Seg a Sex: 8h às 18h · Sáb: 8h às 13h",
-  telefone: "(00) 00000-0000",
+  horario: "Seg a Sex: 8h às 18h · Sáb: 8h às 13h", // provisório (demonstração)
 };
 
 // Aplica a configuração no HTML
 document.querySelectorAll("[data-brand]").forEach(el => (el.textContent = CONFIG.nome));
-document.querySelectorAll("[data-address]").forEach(el => (el.textContent = CONFIG.endereco));
 document.querySelectorAll("[data-hours]").forEach(el => (el.textContent = CONFIG.horario));
-document.querySelectorAll("[data-phone]").forEach(el => (el.textContent = CONFIG.telefone));
 document.title = `${CONFIG.nome} | Lavanderia`;
 
+// Numero valido = so digitos (10 a 15) e fora do padrao de exemplo (zeros). Sem numero autorizado
+// o site fica em modo demonstrativo: os botoes nao abrem conversa com ninguem.
+const waOk = /^\d{10,15}$/.test(CONFIG.whatsapp) && !/^\d{2}0{8,}/.test(CONFIG.whatsapp);
 document.querySelectorAll("[data-whatsapp]").forEach(a => {
+  if (!waOk) {
+    a.title = "Demonstração: o número de WhatsApp ainda não foi configurado";
+    return; // mantem href="#contato"
+  }
   const msg = a.dataset.msg || CONFIG.mensagem;
   a.href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
   a.target = "_blank";
@@ -187,4 +190,23 @@ if (timeEl) {
   }, { threshold: 0.2, rootMargin: "0px 0px -8% 0px" });
   io.observe(list);
   document.documentElement.classList.add("flow-ready");
+})();
+
+// ============================================================
+// FAQ: accordion com uma resposta aberta por vez
+// ============================================================
+(() => {
+  const btns = [...document.querySelectorAll(".faq__btn")];
+  if (!btns.length) return;
+  const set = (btn, open) => {
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    document.getElementById(btn.getAttribute("aria-controls")).classList.toggle("is-open", open);
+  };
+  btns.forEach(b => {
+    set(b, false);
+    b.addEventListener("click", () => {
+      const open = b.getAttribute("aria-expanded") !== "true";
+      btns.forEach(o => set(o, o === b && open));
+    });
+  });
 })();
