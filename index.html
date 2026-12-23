@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
+  <script>document.documentElement.classList.add("js")</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lava Verde | Lavanderia</title>
   <meta name="description" content="Lavagem, secagem e passadoria sem você pegar tanque. Chama no WhatsApp.">
@@ -21,12 +22,12 @@
       <span data-brand>Lava Verde</span>
     </a>
     <nav class="nav" id="nav" aria-label="Principal">
-      <a href="#servicos">Serviços</a>
-      <a href="#como">Como funciona</a>
-      <a href="#duvidas">Dúvidas</a>
-      <a href="#contato">Contato</a>
+      <a href="#servicos"><span class="nav__label"><span class="roll"><span class="roll__a">Serviços</span><span class="roll__b" aria-hidden="true">Serviços</span></span></span></a>
+      <a href="#como"><span class="nav__label"><span class="roll"><span class="roll__a">Como funciona</span><span class="roll__b" aria-hidden="true">Como funciona</span></span></span></a>
+      <a href="#duvidas"><span class="nav__label"><span class="roll"><span class="roll__a">Dúvidas</span><span class="roll__b" aria-hidden="true">Dúvidas</span></span></span></a>
+      <a href="#contato"><span class="nav__label"><span class="roll"><span class="roll__a">Contato</span><span class="roll__b" aria-hidden="true">Contato</span></span></span></a>
     </nav>
-    <a class="btn btn--sm" data-whatsapp href="#contato">Chamar no zap</a>
+    <a class="btn btn--sm" data-whatsapp href="#contato">Chamar no zap<svg class="btn__arrow" viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8"/></svg></a>
     <button class="burger" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
   </div>
 </header>
@@ -206,58 +207,79 @@
     </div>
   </section>
 
-  <!-- INFO -->
-  <div class="infobar">
-    <div class="wrap infobar__in">
-      <div><span>Onde fica</span><b data-address>Rua Exemplo, 123, Bairro, Cidade</b></div>
-      <div><span>Horário</span><b data-hours>Seg a Sex: 8h às 18h · Sáb: 8h às 13h</b></div>
-      <div><span>Fala com a gente</span><a data-whatsapp data-msg="Olá! Vim pelo site." href="#contato"><b>Chamar no WhatsApp →</b></a></div>
-    </div>
-  </div>
-
   <!-- SERVIÇOS -->
-  <section class="block" id="servicos">
-    <div class="wrap">
-      <h2 class="h-big">O que a gente lava</h2>
-      <p class="block__intro">Clica no que você precisa que já abre o WhatsApp com a mensagem pronta.</p>
+  <section class="svc-sec" id="servicos" aria-labelledby="svc-titulo">
+    <div class="svc-wrap">
 
-      <div class="menu">
-        <a class="menu__row" data-whatsapp data-msg="Olá! Quero lavar roupas do dia a dia por quilo." href="#contato">
-          <span class="menu__n">01</span>
-          <span class="menu__name">Lavagem por quilo</span>
-          <span class="menu__desc">Roupa do dia a dia: lava, seca e volta dobradinha.</span>
-          <span class="menu__go">pedir →</span>
-        </a>
-        <a class="menu__row" data-whatsapp data-msg="Olá! Quero lavar cama, mesa e banho (edredom, cobertor, toalhas...)." href="#contato">
-          <span class="menu__n">02</span>
-          <span class="menu__name">Cama, mesa e banho</span>
-          <span class="menu__desc">Edredom, cobertor, lençol, toalha, cortina. O que não cabe na sua máquina cabe na nossa.</span>
-          <span class="menu__go">pedir →</span>
-        </a>
-        <a class="menu__row" data-whatsapp data-msg="Olá! Quero um orçamento de passadoria." href="#contato">
-          <span class="menu__n">03</span>
-          <span class="menu__name">Passadoria</span>
-          <span class="menu__desc">Camisa e roupa social lisinha, no cabide ou dobrada.</span>
-          <span class="menu__go">pedir →</span>
-        </a>
-        <a class="menu__row" data-whatsapp data-msg="Olá! Tenho peças delicadas para lavar." href="#contato">
-          <span class="menu__n">04</span>
-          <span class="menu__name">Peça delicada</span>
-          <span class="menu__desc">Vestido de festa, tecido fino, casaco. Tratamento separado, sem misturar com o resto.</span>
-          <span class="menu__go">pedir →</span>
-        </a>
-        <a class="menu__row" data-whatsapp data-msg="Olá! Preciso de um serviço com urgência (express)." href="#contato">
-          <span class="menu__n">05</span>
-          <span class="menu__name">Express</span>
-          <span class="menu__desc">Tá com pressa? Fala com a gente que a gente dá um jeito.</span>
-          <span class="menu__go">pedir →</span>
-        </a>
-        <a class="menu__row" data-whatsapp data-msg="Olá! Vocês buscam e entregam no meu endereço?" href="#contato">
-          <span class="menu__n">06</span>
-          <span class="menu__name">Busca e entrega</span>
-          <span class="menu__desc">A gente pega a trouxa e leva de volta na sua porta.</span>
-          <span class="menu__go">pedir →</span>
-        </a>
+      <header class="svc-head">
+        <p class="svc-eyebrow rv" data-reveal>Nossos serviços</p>
+        <h2 class="svc-title" id="svc-titulo" data-reveal>
+          <span class="mask"><span class="mask__in">Roupa limpa.</span></span>
+          <span class="mask"><span class="mask__in" style="--i:1">Tempo de sobra.</span></span>
+        </h2>
+        <p class="svc-lead rv" data-reveal style="--d:.2s">Do básico do dia a dia àquela peça que merece um cuidado especial.</p>
+      </header>
+
+      <div class="svc-grid">
+
+        <!-- Lavagem por quilo: destaque principal -->
+        <article class="svc svc--lava svc--photo" data-reveal>
+          <div class="svc__photo">
+            <img class="svc__img" src="assets/lavagem-por-quilo.webp" width="2048" height="1365" loading="lazy" decoding="async"
+                 alt="Cesto de palha com uma pilha de camisetas coloridas dobradas, sobre uma mesa de madeira clara, diante de uma parede bege.">
+          </div>
+          <div class="svc__over">
+            <h3 class="svc__name">Lavagem por quilo</h3>
+            <p class="svc__desc">Roupa do dia a dia: lava, seca e volta dobradinha.</p>
+            <a class="btn svc__cta" data-whatsapp data-msg="Olá! Quero lavar roupas do dia a dia por quilo." href="#contato">Solicitar serviço <svg class="svc__arrow" viewBox="0 0 16 10" width="16" height="10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 5h13M10 1l4 4-4 4"/></svg></a>
+          </div>
+        </article>
+
+        <!-- Express: titulo + foto + painel ciano -->
+        <article class="svc svc--express svc--photo rv" data-reveal style="--d:.12s">
+          <h3 class="svc__name">Express</h3>
+          <div class="svc__photo">
+            <img class="svc__img" src="assets/express.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="Pilha de roupas dobradas em tons de creme e verde ao lado de um cronômetro, com uma máquina de lavar ao fundo, em um ambiente iluminado pelo sol.">
+          </div>
+          <div class="svc__foot">
+            <p class="svc__desc">Tá com pressa? Fala com a gente que a gente dá um jeito.</p>
+            <a class="svc__cta svc__cta--link" data-whatsapp data-msg="Olá! Preciso de um serviço com urgência (express)." href="#contato">Consultar disponibilidade <svg class="svc__arrow" viewBox="0 0 16 10" width="16" height="10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 5h13M10 1l4 4-4 4"/></svg></a>
+          </div>
+        </article>
+
+        <!-- Cama, mesa e banho -->
+        <article class="svc svc--cama svc--photo" data-reveal>
+          <div class="svc__photo">
+            <img class="svc__img" src="assets/cama-mesa-banho.webp" width="980" height="980" loading="lazy" decoding="async"
+                 alt="Pilha de toalhas brancas, cinza e bege dobradas sobre uma cama com manta de tricô, ao lado de um cesto de palha com roupas, em um quarto com luz natural.">
+          </div>
+          <div class="svc__cap">
+            <h3 class="svc__name">Cama, mesa e banho</h3>
+            <p class="svc__desc">Edredom, cobertor, lençol, toalha, cortina. O que não cabe na sua máquina cabe na nossa.</p>
+            <a class="svc__cta svc__cta--link" data-whatsapp data-msg="Olá! Quero lavar cama, mesa e banho (edredom, cobertor, toalhas...)." href="#contato">Solicitar orçamento <svg class="svc__arrow" viewBox="0 0 16 10" width="16" height="10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 5h13M10 1l4 4-4 4"/></svg></a>
+          </div>
+        </article>
+
+        <!-- Passadoria -->
+        <article class="svc svc--pass svc--photo" data-reveal style="--d:.12s">
+          <div class="svc__photo">
+            <img class="svc__img" src="assets/passadoria.webp" width="1024" height="1024" loading="lazy" decoding="async"
+                 alt="Três camisas sociais brancas bem passadas, penduradas em cabides de madeira dentro de um armário.">
+          </div>
+          <div class="svc__cap">
+            <h3 class="svc__name">Passadoria</h3>
+            <p class="svc__desc">Camisa e roupa social lisinha, no cabide ou dobrada.</p>
+            <a class="svc__cta svc__cta--link" data-whatsapp data-msg="Olá! Quero um orçamento de passadoria." href="#contato">Solicitar passadoria <svg class="svc__arrow" viewBox="0 0 16 10" width="16" height="10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 5h13M10 1l4 4-4 4"/></svg></a>
+          </div>
+        </article>
+
+        <!-- Busca e entrega: faixa horizontal -->
+        <article class="svc svc--busca rv" data-reveal>
+          <h3 class="svc__name">Busca e entrega</h3>
+          <p class="svc__desc">A gente pega a trouxa e leva de volta na sua porta.</p>
+          <a class="btn btn--light svc__cta" data-whatsapp data-msg="Olá! Vocês buscam e entregam no meu endereço?" href="#contato">Solicitar coleta <svg class="svc__arrow" viewBox="0 0 16 10" width="16" height="10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 5h13M10 1l4 4-4 4"/></svg></a>
+        </article>
+
       </div>
     </div>
   </section>
