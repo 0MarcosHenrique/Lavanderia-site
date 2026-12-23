@@ -171,3 +171,20 @@ if (timeEl) {
   }, { threshold: 0.15, rootMargin: "0px 0px -6% 0px" });
   els.forEach(el => io.observe(el));
 })();
+
+// ============================================================
+// Como funciona: linha de progresso + circulos (executa uma unica vez)
+// ============================================================
+(() => {
+  const sec = document.querySelector(".flow");
+  const list = sec && sec.querySelector(".flow__steps");
+  if (!list || !("IntersectionObserver" in window)) return;                  // sem IO: tudo visivel
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return; // movimento reduzido: tudo visivel
+  const io = new IntersectionObserver((entries, obs) => {
+    if (!entries.some(e => e.isIntersecting)) return;
+    sec.classList.add("is-run");
+    obs.disconnect();
+  }, { threshold: 0.2, rootMargin: "0px 0px -8% 0px" });
+  io.observe(list);
+  document.documentElement.classList.add("flow-ready");
+})();
